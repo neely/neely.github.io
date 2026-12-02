@@ -2,7 +2,7 @@
 layout: post
 title: "Playing with my nameplate"
 date: 2026-06-24
-tags: [llm, website, css, geocities]
+categories: [llm, website, css, geocities]
 excerpt: "I needed to put chatGPT through its paces so decided to update the oldest website I have"
 ---
 

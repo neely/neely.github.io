@@ -2,7 +2,7 @@
 layout: post
 title: "Building a Mobile-First Post Composer for Jekyll"
 date: 2026-06-18
-tags: [jekyll, github, tools, claude, web]
+categories: [jekyll, github, tools, claude, web]
 excerpt: "I built a single HTML file that lets me write and publish blog posts from my phone, directly to GitHub Pages, with no server required."
 ---
 

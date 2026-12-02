@@ -2,7 +2,7 @@
 layout: post
 title: "Solo Agent Context Kit"
 date: 2026-07-13
-tags: [context management, LLM, vibe coding]
+categories: [context management, LLM, vibe coding]
 excerpt: "I have been bouncing between LLMs, both for work and for personal, and realized  I love having projects on each, but I did not like that they were behind walls."
 ---
 

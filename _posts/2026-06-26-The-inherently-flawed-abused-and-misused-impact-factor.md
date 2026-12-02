@@ -2,7 +2,7 @@
 layout: post
 title: "The inherently flawed, abused and misused impact factor"
 date: 2026-06-26
-tags: [if, q.e.d., impact-factor, dora]
+categories: [if, q.e.d., impact-factor, dora]
 excerpt: "So way back when in 2023 this popped up on Twitter and it cracked me up so hard. We are constantly trying to avoid reading things and thinking, and so this satirical \"Impact Shade\" was developed by BioRxIF"
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "VS Code + GitHub Desktop Git Cheat Sheet"
 date: 2026-06-22
-tags: [github, gitlab, vscode]
+categories: [github, gitlab, vscode]
 excerpt: "I need a cheat sheet for using git in VSCode or desktop app, and this is it."
 ---
 
