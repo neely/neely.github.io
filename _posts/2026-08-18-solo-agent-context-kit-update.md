@@ -2,7 +2,7 @@
 layout: post
 title: "Solo Agent Context Kit, what changed since July"
 date: 2026-08-18
-tags: [context management, LLM, vibe coding]
+categories: [context management, LLM, vibe coding]
 excerpt: "Back in July I wrote up the [Solo Agent Context Kit](http://neely.github.io/agent-context-kit/) and mostly left it alone. Since then it has been running on real projects, not just the template repo, and like anything that survives contact with actual work it did not stay the same shape. I want to log what changed and why, partly so I remember, and partly because I know a few people picked up the template."
 ---
 

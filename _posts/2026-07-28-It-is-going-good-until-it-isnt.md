@@ -2,7 +2,7 @@
 layout: post
 title: "It is going good, until it isn't"
 date: 2026-07-28
-tags: [mascot, metaproteomics, fasta]
+categories: [mascot, metaproteomics, fasta]
 excerpt: "Alright, so I have been working on something for the last couple months, basically doing some analysis of these stool samples samples."
 ---
 

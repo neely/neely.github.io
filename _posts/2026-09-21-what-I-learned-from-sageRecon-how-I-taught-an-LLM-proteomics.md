@@ -2,7 +2,7 @@
 layout: post
 title: "what I learned from sageRecon: how I taught an LLM proteomics"
 date: 2026-09-21
-tags: [llm, sagerecon, context-engineering, llm-knowledgebase]
+categories: [llm, sagerecon, context-engineering, llm-knowledgebase]
 excerpt: "What started as a joke on July 3 turned into a project I didn't intend to do and lessons I didn't expect I would learn."
 ---
 

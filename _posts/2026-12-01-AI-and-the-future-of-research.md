@@ -2,7 +2,7 @@
 layout: post
 title: "AI and the future of research"
 date: 2026-12-01
-tags: [ai, future, overlords, riemann-hypothesis, onlyfans-science]
+categories: [ai, future, overlords, riemann-hypothesis, onlyfans-science]
 ---
 
 I am capturing this maybe cause I can come back later and laugh about how dumb I sound. So I guess this came about when those math proofs were dropped on all the math problems 6 October 2026. The Riemann Hypothesis (RH) solution got all the buzz, but the quasi-RH proof was apparently much smaller and written/edited by a human. The interesting part pointed out in this [Quanta article](https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/) was that someone is making a class out of studying the proof for undergrads and grad students. I have math prof friends and apparently their PhD is pick a hard problem and spend years to solve it.

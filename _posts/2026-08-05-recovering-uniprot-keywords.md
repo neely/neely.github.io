@@ -2,7 +2,7 @@
 layout: post
 title: "Recovering UniProt Keywords for deleted accessions"
 date: 2026-08-05
-tags: [metaproteomics, uniprot, python, keywords]
+categories: [metaproteomics, uniprot, python, keywords]
 excerpt: "If you searched against a pre-June 2026 UniProt database, some of your identified proteins no longer exist in the current release — and that means no keywords."
 ---
 
